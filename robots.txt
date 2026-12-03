@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arunika-crumbs-brew.vercel.app/sitemap.xml
