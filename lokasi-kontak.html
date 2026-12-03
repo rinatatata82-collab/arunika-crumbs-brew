@@ -46,7 +46,7 @@
       }
     }
   </style>
-<script>(function(){try{var d=document.documentElement,m=localStorage.getItem('arunika_theme');if(m==='dark'||(!m&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark');var l=localStorage.getItem('arunika_lang');if(l==='en'||l==='id')d.lang=l;else if(((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().indexOf('en')===0)d.lang='en'}catch(e){}})();</script>
+<script src="theme-init.js"></script>
 <link href="theme.css" rel="stylesheet"/>
 </head>
 <body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-fixed">
@@ -427,17 +427,7 @@
 </div>
 </nav>
 <!-- Interactive JavaScript logic -->
-<script>
-(function () {
-  var btn = document.getElementById('btn-copy-address'); if (!btn) return;
-  btn.addEventListener('click', function () {
-    var text = document.getElementById('full-address-text').textContent.replace(/\s+/g, ' ').trim();
-    var done = function (k) { Arunika.toast(I18N.t(k), 'content_copy'); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done('loc.copied'); }, function () { done('loc.copy_fail'); });
-    else done('loc.copy_fail');
-  });
-})();
-</script>
+<script src="js-lokasi-kontak-1.js"></script>
 <script src="menu-data.js"></script>
 <script src="i18n.js"></script>
 <script src="app.js"></script>

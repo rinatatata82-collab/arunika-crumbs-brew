@@ -46,7 +46,7 @@
       }
     }
   </style>
-<script>(function(){try{var d=document.documentElement,m=localStorage.getItem('arunika_theme');if(m==='dark'||(!m&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark');var l=localStorage.getItem('arunika_lang');if(l==='en'||l==='id')d.lang=l;else if(((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().indexOf('en')===0)d.lang='en'}catch(e){}})();</script>
+<script src="theme-init.js"></script>
 <link href="theme.css" rel="stylesheet"/>
 </head>
 <body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-fixed">
@@ -246,19 +246,7 @@
 </div>
 </nav>
 <!-- Interactive JavaScript logic -->
-<script>
-(function () {
-  var items = document.querySelectorAll('.faq-item');
-  items.forEach(function (it) {
-    var b = it.querySelector('.faq-q');
-    b.addEventListener('click', function () {
-      var open = it.getAttribute('data-open') !== 'true';
-      items.forEach(function (o) { o.setAttribute('data-open', 'false'); o.querySelector('.faq-q').setAttribute('aria-expanded', 'false'); });
-      if (open) { it.setAttribute('data-open', 'true'); b.setAttribute('aria-expanded', 'true'); }
-    });
-  });
-})();
-</script>
+<script src="js-faq-1.js"></script>
 <script src="menu-data.js"></script>
 <script src="i18n.js"></script>
 <script src="app.js"></script>

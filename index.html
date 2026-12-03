@@ -32,7 +32,7 @@
     .hero-dot.is-active{width:28px;background:#fff}
     @media (prefers-reduced-motion:reduce){.hero-slide{transition:opacity .01s;transform:none}}
   </style>
-<script>(function(){try{var d=document.documentElement,m=localStorage.getItem('arunika_theme');if(m==='dark'||(!m&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark');var l=localStorage.getItem('arunika_lang');if(l==='en'||l==='id')d.lang=l;else if(((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().indexOf('en')===0)d.lang='en'}catch(e){}})();</script>
+<script src="theme-init.js"></script>
 <link href="theme.css" rel="stylesheet"/>
 </head>
 <body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-fixed">
@@ -347,15 +347,7 @@
 <a class="flex flex-col items-center justify-center min-w-0 min-h-[48px] flex-1 text-on-surface-variant hover:text-secondary transition-all" data-path="faq" href="faq.html"><span aria-hidden="true" class="material-symbols-outlined text-[22px]">help</span><span class="font-label-md text-[10px] mt-0.5 truncate max-w-full" data-i18n="nav.faq">FAQ</span></a>
 </div>
 </nav>
-<script>
-(function(){var h=document.querySelector('.hero-slider');if(!h)return;var sl=h.querySelectorAll('.hero-slide'),dt=h.querySelectorAll('.hero-dot'),i=0,tm;
-function go(n){i=(n+sl.length)%sl.length;sl.forEach(function(e,k){e.classList.toggle('is-active',k===i)});dt.forEach(function(e,k){e.classList.toggle('is-active',k===i)});}
-function start(){clearInterval(tm);if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;tm=setInterval(function(){go(i+1)},5000);}
-dt.forEach(function(d){d.addEventListener('click',function(){go(+d.getAttribute('data-slide'));start();});});
-var x0=null;h.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
-h.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));start();}x0=null},{passive:true});
-start();})();
-</script>
+<script src="js-index-1.js"></script>
 <script src="menu-data.js"></script>
 <script src="i18n.js"></script>
 <script src="app.js"></script>
